@@ -7,3 +7,5 @@ Builds a simple watering and care schedule for the plants you name, with plain c
 Run `/plant-care-reminder` followed by your plants and where you keep them — or just say "Make a watering schedule for my plants".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
